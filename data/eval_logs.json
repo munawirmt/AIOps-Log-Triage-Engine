@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LOG-01",
+    "log_line": "2026-12-04 10:01:12 INFO [healthcheck] GET /health 200 OK latency=4ms",
+    "expected_status": "NORMAL",
+    "expected_incident_id": null
+  },
+  {
+    "id": "LOG-02",
+    "log_line": "2026-12-04 10:02:45 ERROR [auth-service] ConnectionError: Redis timeout validating session token port 6379",
+    "expected_status": "KNOWN_INCIDENT",
+    "expected_incident_id": "INC-201"
+  },
+  {
+    "id": "LOG-03",
+    "log_line": "2026-12-04 10:05:19 ERROR [postgres-primary] OperationalError: remaining connection slots reserved for superuser",
+    "expected_status": "KNOWN_INCIDENT",
+    "expected_incident_id": "INC-203"
+  },
+  {
+    "id": "LOG-04",
+    "log_line": "2026-12-04 10:09:33 CRITICAL [gpu-inference] CUDA out of memory while loading tensor weights shard-04",
+    "expected_status": "UNKNOWN_ANOMALY",
+    "expected_incident_id": null
+  },
+  {
+    "id": "LOG-05",
+    "log_line": "",
+    "expected_status": "INVALID",
+    "expected_incident_id": null
+  }
+]
